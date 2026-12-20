@@ -1,5 +1,7 @@
 # STL check and repair
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Inspect ASCII or binary STL topology locally and remove duplicate or collapsed faces with before and after checks.
 
 
